@@ -36,7 +36,7 @@ Thay vì tinh chỉnh toàn bộ các mô hình ngôn ngữ thị giác lớn (t
 
 | STT | File Notebook | Bộ dữ liệu | Backbone | Chiến lược huấn luyện |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | `TT_TTNT_IFND_Tranfer_Learning_ErrorSample.ipynb` | IFND | `CLIP-ViT-B/32` | Transfer Learning / LP (Đóng băng CLIP — **Đề xuất**) |
+| 1 | `TT_TTNT_IFND_Tranfer_Learning.ipynb` | IFND | `CLIP-ViT-B/32` | Transfer Learning / LP (Đóng băng CLIP — **Đề xuất**) |
 | 2 | `IFND_LightMFND_CLIP_ViT_B_32_FFT.ipynb` | IFND | `CLIP-ViT-B/32` | Full Fine-Tuning (Baseline 2) |
 | 3 | `IFND_LightMFND-CLIP-ViT-L14-LP.ipynb` | IFND | `CLIP-ViT-L/14` | Transfer Learning / LP (Baseline 1) |
 | 4 | `TT_TTNT_MirageNews_Tranfer_Learning.ipynb` | MiRAGeNews | `CLIP-ViT-B/32` | Transfer Learning / LP (Đóng băng CLIP — **Đề xuất**) |
